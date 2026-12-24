@@ -343,6 +343,9 @@
         display: flex; flex-wrap: wrap; gap: 8px 24px;
       }
       .stack-line b { color: var(--ink); font-weight: 500; }
+      .project-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; margin-top: 26px; }
+      .project-cta .demo-note { font-family: var(--mono); font-size: 12.5px; line-height: 1.6; color: var(--muted); }
+      .project-cta .demo-note b { color: var(--violet); font-weight: 500; }
 
       /* interface composition (illustrative, not a screenshot) */
       .mock-wrap { position: relative; }
@@ -1361,7 +1364,7 @@
           <div class="project-head reveal">
             <span class="p-idx">/ 02</span>
             <h3 id="athlete-h">AthleteOS</h3>
-            <span class="p-kind">Multi-sport performance dashboard<br />Personal project</span>
+            <span class="p-kind">Multi-sport performance dashboard<br />Personal project · Live demo</span>
           </div>
           <div class="project-grid flip">
             <div class="project-copy reveal">
@@ -1379,6 +1382,13 @@
               <div class="stack-line" aria-label="AthleteOS stack">
                 <span><b>React.js</b></span><span>Redux Toolkit</span><span><b>Tailwind CSS</b></span>
                 <span>Recharts</span><span>TanStack Table</span><span>Formik · Yup</span><span><b>Strava API</b></span>
+              </div>
+              <div class="project-cta">
+                <a class="btn btn-solid" href="https://athelete-os.vercel.app" target="_blank" rel="noopener noreferrer">
+                  Open live demo
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                </a>
+                <span class="demo-note"><b>athelete-os.vercel.app</b><br />One-click demo — no account needed</span>
               </div>
             </div>
             <div class="visual reveal">
